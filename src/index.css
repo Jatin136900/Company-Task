@@ -1,0 +1,89 @@
+body {
+  font-family: Arial;
+  background: #f3f4f6;
+}
+
+.app {
+  padding: 20px;
+}
+
+.canvas {
+  margin-top: 20px;
+}
+
+.node-wrapper {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.node {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.node.start { background: #bfdbfe; }
+.node.action { background: #bbf7d0; }
+.node.branch { background: #fde68a; }
+.node.end { background: #fecaca; }
+
+.node p {
+  cursor: pointer;
+}
+
+.btns button {
+  margin: 4px;
+  font-size: 12px;
+}
+
+.del {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+
+.children {
+  margin-top: 20px;
+}
+
+.children::before {
+  content: "";
+  display: block;
+  margin: auto;
+  width: 2px;
+  height: 20px;
+  background: #333;
+}
+
+/* BRANCH */
+.branch {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.branch-col {
+  position: relative;
+}
+
+.branch-col::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: #333;
+}
+
+.save-btn {
+  padding: 6px 12px;
+}
